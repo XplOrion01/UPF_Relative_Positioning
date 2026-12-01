@@ -1,0 +1,386 @@
+{
+ "dt": 0.1,
+ "steps": 1200,
+ "scenarios": [
+  {
+   "file": "S01_F1_circles_opposite.csv",
+   "name": "S01_F1_circles_opposite",
+   "family": "circles",
+   "variant": "opposite",
+   "sigma_uwb": 0.1,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 4.44,
+   "min_dist": 4.44,
+   "max_dist": 18.3,
+   "mean_dist": 11.23,
+   "sha256": "02ce57c3e4767a1379afbcaaec34d759e9ce0065c196425459cd075f0880d8aa"
+  },
+  {
+   "file": "S02_F1_circles_same_dir.csv",
+   "name": "S02_F1_circles_same_dir",
+   "family": "circles",
+   "variant": "same_dir",
+   "sigma_uwb": 0.15,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 1.7,
+   "min_dist": 1.22,
+   "max_dist": 13.83,
+   "mean_dist": 7.73,
+   "sha256": "c648b4267c1554667ae8c438b3f06c831eae0d1d5b1dd9991b6fe284b75b823b"
+  },
+  {
+   "file": "S03_F1_circles_speeds.csv",
+   "name": "S03_F1_circles_speeds",
+   "family": "circles",
+   "variant": "speeds",
+   "sigma_uwb": 0.2,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 4.39,
+   "min_dist": 3.52,
+   "max_dist": 13.68,
+   "mean_dist": 9.31,
+   "sha256": "8dff99739587190cf5ea2859b1fa909d1a3896f0065ec4e048e3cbfd8d747eaa"
+  },
+  {
+   "file": "S04_F1_circles_concentric.csv",
+   "name": "S04_F1_circles_concentric",
+   "family": "circles",
+   "variant": "concentric",
+   "sigma_uwb": 0.25,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 7.96,
+   "min_dist": 2.99,
+   "max_dist": 9.01,
+   "mean_dist": 6.67,
+   "sha256": "2024be507bcf2cc78e77957eac9f51a39f21db53a06b4dfaca508bd6b5ed7ba9"
+  },
+  {
+   "file": "S05_F2_eights_e3_e4.csv",
+   "name": "S05_F2_eights_e3_e4",
+   "family": "eights",
+   "variant": "e3_e4",
+   "sigma_uwb": 0.1,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 7.81,
+   "min_dist": 2.88,
+   "max_dist": 19.49,
+   "mean_dist": 11.49,
+   "sha256": "50de50932a10301de3f52b6b4bb702052e8f41e065aa1edeaf48bc44dfd491cd"
+  },
+  {
+   "file": "S06_F2_eights_mirror.csv",
+   "name": "S06_F2_eights_mirror",
+   "family": "eights",
+   "variant": "mirror",
+   "sigma_uwb": 0.15,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.36,
+   "min_dist": 4.0,
+   "max_dist": 11.36,
+   "mean_dist": 8.25,
+   "sha256": "ee5251e4fa8b5068514ff4bcb1e4190f01b337882597a37011def94a91dc39da"
+  },
+  {
+   "file": "S07_F2_eights_e4_e25.csv",
+   "name": "S07_F2_eights_e4_e25",
+   "family": "eights",
+   "variant": "e4_e25",
+   "sigma_uwb": 0.2,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.41,
+   "min_dist": 4.07,
+   "max_dist": 17.03,
+   "mean_dist": 9.76,
+   "sha256": "39912879ae548e055759e708535bf420abc36dcba5f4ef44c008ddf41032f0d0"
+  },
+  {
+   "file": "S08_F2_eights_e25_e5.csv",
+   "name": "S08_F2_eights_e25_e5",
+   "family": "eights",
+   "variant": "e25_e5",
+   "sigma_uwb": 0.25,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.97,
+   "min_dist": 5.5,
+   "max_dist": 13.49,
+   "mean_dist": 9.71,
+   "sha256": "31d32f1e7e0dcf1d3386fc733c67f8d36f6154c00be15a876667b3cb2983c37d"
+  },
+  {
+   "file": "S09_F3_lines_crossing_uturn.csv",
+   "name": "S09_F3_lines_crossing_uturn",
+   "family": "lines",
+   "variant": "crossing_uturn",
+   "sigma_uwb": 0.1,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 12.49,
+   "min_dist": 3.54,
+   "max_dist": 14.04,
+   "mean_dist": 7.56,
+   "sha256": "97ebe3d7f7b6b82d0b8ae7bc6a7b24d254040bc720b8c4c38d1799b4e6ec7973"
+  },
+  {
+   "file": "S10_F3_lines_parallel.csv",
+   "name": "S10_F3_lines_parallel",
+   "family": "lines",
+   "variant": "parallel",
+   "sigma_uwb": 0.15,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 3.0,
+   "min_dist": 3.0,
+   "max_dist": 3.0,
+   "mean_dist": 3.0,
+   "sha256": "9d739c88d2d2b0a6d063f05e71705ffee22b48e64a40ff56d012d1b64eec90a8"
+  },
+  {
+   "file": "S11_F3_lines_headon_turn.csv",
+   "name": "S11_F3_lines_headon_turn",
+   "family": "lines",
+   "variant": "headon_turn",
+   "sigma_uwb": 0.2,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 24.02,
+   "min_dist": 2.0,
+   "max_dist": 24.02,
+   "mean_dist": 5.43,
+   "sha256": "fc71be43c49136f23f82ea8bfa4aac3b920324c7e773d7f51e4e6839a97e2df2"
+  },
+  {
+   "file": "S12_F3_lines_L_shapes.csv",
+   "name": "S12_F3_lines_L_shapes",
+   "family": "lines",
+   "variant": "L_shapes",
+   "sigma_uwb": 0.25,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 10.78,
+   "min_dist": 2.12,
+   "max_dist": 17.27,
+   "mean_dist": 7.65,
+   "sha256": "fc91fb93d6c05e8b15ea2edd805a9df77a710cc378523202ac6be96e923a9b13"
+  },
+  {
+   "file": "S13_F4_stopgo_B_pauses.csv",
+   "name": "S13_F4_stopgo_B_pauses",
+   "family": "stopgo",
+   "variant": "B_pauses",
+   "sigma_uwb": 0.1,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 4.44,
+   "min_dist": 4.44,
+   "max_dist": 17.49,
+   "mean_dist": 10.88,
+   "sha256": "aac381f09dc5d78ee41eb6b83cdd356ef06b9d831a5e2c34e0c3552239807cbb"
+  },
+  {
+   "file": "S14_F4_stopgo_A_pauses_8.csv",
+   "name": "S14_F4_stopgo_A_pauses_8",
+   "family": "stopgo",
+   "variant": "A_pauses_8",
+   "sigma_uwb": 0.15,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.69,
+   "min_dist": 2.81,
+   "max_dist": 11.13,
+   "mean_dist": 6.84,
+   "sha256": "8c7e212ae4c4a336566fbe8d8381de4093c1dec611c56c4647db9bc8f3b99dd8"
+  },
+  {
+   "file": "S15_F4_stopgo_alternate.csv",
+   "name": "S15_F4_stopgo_alternate",
+   "family": "stopgo",
+   "variant": "alternate",
+   "sigma_uwb": 0.2,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 7.96,
+   "min_dist": 2.99,
+   "max_dist": 9.01,
+   "mean_dist": 6.39,
+   "sha256": "5b47aff3c3e6df6a75ac0c417d07c0cce7c3f65bb99785fce58d9ba3f42b4032"
+  },
+  {
+   "file": "S16_F4_stopgo_A_long_stop.csv",
+   "name": "S16_F4_stopgo_A_long_stop",
+   "family": "stopgo",
+   "variant": "A_long_stop",
+   "sigma_uwb": 0.25,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 7.73,
+   "min_dist": 1.99,
+   "max_dist": 8.01,
+   "mean_dist": 5.84,
+   "sha256": "8998f7b9f91462b4047c847a2e6d01e60e3371186613adbf5ca0015aa08af6cc"
+  },
+  {
+   "file": "S17_F5_patrol_rect_rect_opp.csv",
+   "name": "S17_F5_patrol_rect_rect_opp",
+   "family": "patrol",
+   "variant": "rect_rect_opp",
+   "sigma_uwb": 0.1,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 5.61,
+   "min_dist": 1.99,
+   "max_dist": 14.31,
+   "mean_dist": 7.75,
+   "sha256": "42e470d997695720fb3e0dfd662cabffcdf2c6466c303b08c7a89c7476fb498a"
+  },
+  {
+   "file": "S18_F5_patrol_S_rect.csv",
+   "name": "S18_F5_patrol_S_rect",
+   "family": "patrol",
+   "variant": "S_rect",
+   "sigma_uwb": 0.15,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.4,
+   "min_dist": 3.05,
+   "max_dist": 20.32,
+   "mean_dist": 9.56,
+   "sha256": "0f95396cbfe07fa540d8493f33c43f63a386d29867f9b54aa4779622d752a47a"
+  },
+  {
+   "file": "S19_F5_patrol_rect_same.csv",
+   "name": "S19_F5_patrol_rect_same",
+   "family": "patrol",
+   "variant": "rect_same",
+   "sigma_uwb": 0.2,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 4.24,
+   "min_dist": 3.43,
+   "max_dist": 9.86,
+   "mean_dist": 6.41,
+   "sha256": "6a06316522a91467bde20d840e7c5caa8c9b113a0aa24dc9b0f7588b35095022"
+  },
+  {
+   "file": "S20_F5_patrol_zigzag_S.csv",
+   "name": "S20_F5_patrol_zigzag_S",
+   "family": "patrol",
+   "variant": "zigzag_S",
+   "sigma_uwb": 0.25,
+   "sigma_odo": [
+    0.003,
+    0.002,
+    0.002
+   ],
+   "dt": 0.1,
+   "steps": 1200,
+   "start_dist": 6.71,
+   "min_dist": 6.68,
+   "max_dist": 21.7,
+   "mean_dist": 11.51,
+   "sha256": "1671d85a6792568d0b91d02a217481ad0b8befab5e5b1410654180d52d0522e4"
+  }
+ ]
+}
